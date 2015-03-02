@@ -12,6 +12,6 @@ The following is a list of the currently support units
 
 **Length**
 
-**Coming soon - Volumne**
+**Coming soon - Volume**
 
 
